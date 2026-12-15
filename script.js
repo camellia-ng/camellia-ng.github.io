@@ -1,12 +1,12 @@
 // Project Data Store for dynamic modal injection - English Version
 const projectsDataEn = {
     "arima-forecasting": {
-        title: "Forecasting Vietnam's Foreign Exchange Reserves in 2026 Using the ARIMA Model",
+        title: "Foreign Exchange Reserves Forecasting",
         category: "Time-Series Forecasting",
         role: "Co-author, Data Analyst",
         image: "assets/arima_forecast.png",
         description: "A time-series forecasting project to model and project Vietnam's foreign exchange reserves. Based on historical monthly IMF data (2016–2025), the study selects the ARIMA(1,1,0) model to forecast that Vietnam's reserves will continue an upward trend, reaching approximately $93,294 million (or $93.3 Billion) by December 2026.",
-        stack: ["Eviews", "Excel", "ARIMA Model", "Time-Series Forecasting", "IMF Data"],
+        stack: ["Python", "Eviews", "Excel", "ARIMA Model", "Time-Series Forecasting", "IMF Data"],
         details: [
             "<strong>Literature Review:</strong> Researched and synthesized relevant academic literature on time-series forecasting and international reserves.",
             "<strong>Data Processing:</strong> Collected, cleaned, and processed a monthly time-series dataset of 120 observations (January 2016 – December 2025) from the IMF database.",
@@ -16,7 +16,7 @@ const projectsDataEn = {
         data: "projects/Dự báo trong kinh tế và kinh doanh/Data_Dự báo dự trữ ngoại hối của Việt Nam năm 2026 bằng mô hình ARIMA.csv"
     },
     "labor-structure": {
-        title: "Labor Structure in Vietnam in the Context of the Fourth Industrial Revolution",
+        title: "Labor Structure Exploratory Analysis",
         category: "Published Research",
         role: "Co-author, Data Analyst",
         image: "assets/vietnam_labor.png",
@@ -31,7 +31,7 @@ const projectsDataEn = {
         data: "projects/Báo/Dữ liệu thu thập.xlsx"
     },
     "gender-inequality": {
-        title: "Impact of Gender Inequality in Labor and Employment on Economic Growth in Developing Countries (2015-2022)",
+        title: "Gender Inequality And Economic Growth Regression",
         category: "Econometric Analysis",
         role: "Co-author, Data Analyst",
         image: "assets/gender_equality.png",
@@ -65,12 +65,12 @@ const projectsDataEn = {
 // Project Data Store for dynamic modal injection - Vietnamese Version
 const projectsDataVi = {
     "arima-forecasting": {
-        title: "Dự báo dự trữ ngoại hối của Việt Nam năm 2026 bằng mô hình ARIMA",
+        title: "Dự báo dự trữ ngoại hối",
         category: "Dự báo chuỗi thời gian",
         role: "Đồng tác giả, Chuyên viên phân tích dữ liệu",
         image: "assets/arima_forecast.png",
         description: "Nghiên cứu dự báo chuỗi thời gian nhằm xây dựng mô hình và dự phóng dự trữ ngoại hối của Việt Nam. Dựa trên dữ liệu IMF theo tháng lịch sử (2016–2025), nghiên cứu đã chọn mô hình ARIMA(1,1,0) để dự báo rằng dự trữ của Việt Nam sẽ tiếp tục xu hướng tăng, đạt khoảng 93.294 triệu USD (tương đương 93,3 tỷ USD) vào tháng 12 năm 2026.",
-        stack: ["Eviews", "Excel", "Mô hình ARIMA", "Dự báo chuỗi thời gian", "Dữ liệu IMF"],
+        stack: ["Python", "Eviews", "Excel", "Mô hình ARIMA", "Dự báo chuỗi thời gian", "Dữ liệu IMF"],
         details: [
             "<strong>Tổng quan tài liệu:</strong> Nghiên cứu và tổng hợp các tài liệu học thuật liên quan đến dự báo chuỗi thời gian và dự trữ quốc tế.",
             "<strong>Xử lý dữ liệu:</strong> Thu thập, làm sạch và xử lý chuỗi số liệu theo tháng gồm 120 quan sát (tháng 1 năm 2016 – tháng 12 năm 2025) từ cơ sở dữ liệu IMF.",
@@ -80,7 +80,7 @@ const projectsDataVi = {
         data: "projects/Dự báo trong kinh tế và kinh doanh/Data_Dự báo dự trữ ngoại hối của Việt Nam năm 2026 bằng mô hình ARIMA.csv"
     },
     "labor-structure": {
-        title: "Cơ cấu lao động ở Việt Nam trong bối cảnh cuộc Cách mạng công nghiệp lần thứ tư",
+        title: "Phân tích khám phá cơ cấu lao động",
         category: "Nghiên cứu đã công bố",
         role: "Đồng tác giả, Chuyên viên phân tích dữ liệu",
         image: "assets/vietnam_labor.png",
@@ -95,7 +95,7 @@ const projectsDataVi = {
         data: "projects/Báo/Dữ liệu thu thập.xlsx"
     },
     "gender-inequality": {
-        title: "Tác động của bất bình đẳng giới trong lao động và việc làm đến tăng trưởng kinh tế tại các quốc gia đang phát triển giai đoạn 2015 - 2022",
+        title: "Hồi quy bất bình đẳng giới và tăng trưởng kinh tế",
         category: "Phân tích kinh tế lượng",
         role: "Đồng tác giả, Chuyên viên phân tích dữ liệu",
         image: "assets/gender_equality.png",
@@ -199,17 +199,17 @@ const translations = {
         projArimaMetaLabel: "Data: IMF Monthly (2016-2025)",
         projArimaMetaResult: "Result: 2026 Forecast ~$93.3B",
         projArimaCategory: "Time-Series Forecasting",
-        projArimaTitle: "Forecasting Vietnam's Foreign Exchange Reserves in 2026 Using the ARIMA Model",
+        projArimaTitle: "Foreign Exchange Reserves Forecasting",
         projArimaDesc: "Quantitative research forecasting Vietnam's foreign exchange reserves using an ARIMA model, projecting reserves up to 2026.",
         projLaborMetaLabel: "Data: GSO National (2010-2023)",
         projLaborMetaResult: "Result: Agri. 44% ➔ 26.9%",
         projLaborCategory: "Published Research",
-        projLaborTitle: "Labor Structure in Vietnam in the Context of the Fourth Industrial Revolution",
+        projLaborTitle: "Labor Structure Exploratory Analysis",
         projLaborDesc: "Research paper published in the State Management Journal analyzing sectoral labor transitions and employment dynamics in Vietnam.",
         projGenderMetaLabel: "Data: WB 94 Countries Panel",
         projGenderMetaResult: "Result: GDI Coeff +5.438",
         projGenderCategory: "Econometric Analysis",
-        projGenderTitle: "Impact of Gender Inequality in Labor and Employment on Economic Growth in Developing Countries (2015-2022)",
+        projGenderTitle: "Gender Inequality And Economic Growth Regression",
         projGenderDesc: "Panel data regression analyzing the impact of labor-market gender inequality on economic growth across developing nations (2015–2022).",
         projGrowthMetaLabel: "Data: WB 54 Countries Panel",
         projGrowthMetaResult: "Result: HDI Dominant (+3.48 / +3.81)",
@@ -289,17 +289,17 @@ const translations = {
         projArimaMetaLabel: "Dữ liệu: IMF theo tháng (2016-2025)",
         projArimaMetaResult: "Kết quả: Dự báo 2026 ~$93.3 tỷ USD",
         projArimaCategory: "Dự báo chuỗi thời gian",
-        projArimaTitle: "Dự báo dự trữ ngoại hối của Việt Nam năm 2026 bằng mô hình ARIMA",
+        projArimaTitle: "Dự báo dự trữ ngoại hối",
         projArimaDesc: "Nghiên cứu định lượng dự báo dự trữ ngoại hối của Việt Nam sử dụng mô hình ARIMA, dự phóng mức dự trữ đến năm 2026.",
         projLaborMetaLabel: "Dữ liệu: GSO Quốc gia (2010-2023)",
         projLaborMetaResult: "Kết quả: Nông nghiệp 44% ➔ 26.9%",
         projLaborCategory: "Nghiên cứu đã công bố",
-        projLaborTitle: "Cơ cấu lao động ở Việt Nam trong bối cảnh cuộc Cách mạng công nghiệp lần thứ tư",
+        projLaborTitle: "Phân tích khám phá cơ cấu lao động",
         projLaborDesc: "Nghiên cứu được đăng trên Tạp chí Quản lý nhà nước phân tích sự chuyển dịch cơ cấu lao động ngành và động thái việc làm tại Việt Nam.",
         projGenderMetaLabel: "Dữ liệu: WB Dữ liệu bảng 94 quốc gia",
         projGenderMetaResult: "Kết quả: Hệ số GDI +5.438",
         projGenderCategory: "Phân tích kinh tế lượng",
-        projGenderTitle: "Tác động của bất bình đẳng giới trong lao động và việc làm đến tăng trưởng kinh tế tại các quốc gia đang phát triển giai đoạn 2015 - 2022",
+        projGenderTitle: "Hồi quy bất bình đẳng giới và tăng trưởng kinh tế",
         projGenderDesc: "Hồi quy dữ liệu bảng phân tích tác động của bất bình đẳng giới trên thị trường lao động đối với sự tăng trưởng kinh tế của các quốc gia đang phát triển (2015–2022).",
         projGrowthMetaLabel: "Dữ liệu: WB Dữ liệu bảng 54 quốc gia",
         projGrowthMetaResult: "Kết quả: HDI vượt trội (+3.48 / +3.81)",
@@ -1216,7 +1216,7 @@ document.addEventListener("DOMContentLoaded", () => {
         if (projectId === 'arima-forecasting') {
             modalBody.innerHTML = `
                 <div class="growth-drivers-dashboard-header" data-project-id="arima-forecasting" style="margin-bottom: 0.6rem; padding-bottom: 0.4rem;">
-                    <h3>${currentLang === 'en' ? "FORECASTING VIETNAM'S FOREIGN EXCHANGE RESERVES IN 2026 USING THE ARIMA MODEL" : "DỰ BÁO DỰ TRỮ NGOẠI HỐI CỦA VIỆT NAM NĂM 2026 BẰNG MÔ HÌNH ARIMA"}</h3>
+                    <h3>${currentLang === 'en' ? "FOREIGN EXCHANGE RESERVES FORECASTING" : "DỰ BÁO DỰ TRỮ NGOẠI HỐI"}</h3>
                     <p>${currentLang === 'en' ? "ARIMA(1, 1, 0) Time-Series Forecasting Model (2016-2026)" : "Mô hình dự báo chuỗi thời gian ARIMA(1, 1, 0) (2016-2026)"}</p>
                 </div>
 
@@ -1304,7 +1304,7 @@ document.addEventListener("DOMContentLoaded", () => {
         } else if (projectId === 'labor-structure') {
             modalBody.innerHTML = `
                 <div class="growth-drivers-dashboard-header" data-project-id="labor-structure" style="margin-bottom: 0.6rem; padding-bottom: 0.4rem;">
-                    <h3>${currentLang === 'en' ? "LABOR STRUCTURE IN VIETNAM IN THE CONTEXT OF THE FOURTH INDUSTRIAL REVOLUTION" : "CƠ CẤU LAO ĐỘNG Ở VIỆT NAM TRONG BỐI CẢNH CUỘC CÁCH MẠNG CÔNG NGHIỆP LẦN THỨ TƯ"}</h3>
+                    <h3>${currentLang === 'en' ? "LABOR STRUCTURE EXPLORATORY ANALYSIS" : "PHÂN TÍCH KHÁM PHÁ CƠ CẤU LAO ĐỘNG"}</h3>
                     <p>${currentLang === 'en' ? "National Employment Sector & Demographic Analysis (2010-2023)" : "Phân tích Nhân khẩu học & Cơ cấu ngành việc làm quốc gia (2010-2023)"}</p>
                 </div>
 
@@ -1381,7 +1381,7 @@ document.addEventListener("DOMContentLoaded", () => {
         } else if (projectId === 'gender-inequality') {
             modalBody.innerHTML = `
                 <div class="growth-drivers-dashboard-header" data-project-id="gender-inequality" style="margin-bottom: 0.6rem; padding-bottom: 0.4rem;">
-                    <h3>${currentLang === 'en' ? "IMPACT OF GENDER INEQUALITY IN LABOR AND EMPLOYMENT ON ECONOMIC GROWTH IN DEVELOPING COUNTRIES (2015-2022)" : "TÁC ĐỘNG CỦA BẤT BÌNH ĐẲNG GIỚI TRONG LAO ĐỘNG VÀ VIỆC LÀM ĐẾN TĂNG TRƯỞNG KINH TẾ TẠI CÁC QUỐC GIA ĐANG PHÁT TRIỂN GIAI ĐOẠN 2015 - 2022"}</h3>
+                    <h3>${currentLang === 'en' ? "GENDER INEQUALITY AND ECONOMIC GROWTH REGRESSION" : "HỒI QUY BẤT BÌNH ĐẲNG GIỚI VÀ TĂNG TRƯỞNG KINH TẾ"}</h3>
                     <p>${currentLang === 'en' ? "Panel Regression across 94 Developing Countries (2015-2022)" : "Hồi quy dữ liệu bảng của 94 quốc gia đang phát triển (2015-2022)"}</p>
                 </div>
 
